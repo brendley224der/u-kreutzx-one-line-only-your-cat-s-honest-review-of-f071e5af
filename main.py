@@ -20,11 +20,14 @@ Revision history (written, run, then improved in-session):
        is the cat's verdict, and the twist turns on the 3am zoomies
        (the cat stays not out of love but because it needs an
        audience) -- fresher than the can-opener/rent material.
+  v3: "slow food" -> "slow room service" — sharper image (the human
+      as hotel staff, not just a slow cook); keeps the review format
+      and the 4/5 verdict.
 """
 import os
 
 ENTRY = (
-    "Warm laptop, slow food, locked bathroom door: 4/5 \u2014 "
+    "Warm laptop, slow room service, locked bathroom door: 4/5 \u2014 "
     "I'd leave, but the 3am zoomies need an audience."
 )
 
